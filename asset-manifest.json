@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/phone-case-designer/static/css/main.f4a0ad74.css",
-    "main.js": "/phone-case-designer/static/js/main.ccc03d1e.js",
+    "main.js": "/phone-case-designer/static/js/main.8c9d093e.js",
     "index.html": "/phone-case-designer/index.html",
     "main.f4a0ad74.css.map": "/phone-case-designer/static/css/main.f4a0ad74.css.map",
-    "main.ccc03d1e.js.map": "/phone-case-designer/static/js/main.ccc03d1e.js.map"
+    "main.8c9d093e.js.map": "/phone-case-designer/static/js/main.8c9d093e.js.map"
   },
   "entrypoints": [
     "static/css/main.f4a0ad74.css",
-    "static/js/main.ccc03d1e.js"
+    "static/js/main.8c9d093e.js"
   ]
 }
